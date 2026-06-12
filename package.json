@@ -1,0 +1,13 @@
+{
+  "name": "ai-debugger-poc",
+  "version": "1.0.0",
+  "description": "AI Debugger Proof of Concept",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "nodemon backend/server.js"
+  },
+  "keywords": ["ai", "debugger", "error-analysis"],
+  "author": "",
+  "license": "ISC"
+}
